@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+
+    <form>
+        first number:<input type="number" id="num1"/>
+        last number:<input type="number" id="num2"/>
+    </form>
+
+<select id="op">
+    <option value="+">+</option>
+    <option value="-">-</option>
+    <option value="*">×</option>
+    <option value="/">÷</option>
+    <!-- <option>%</option> -->
+</select>
+
+
+<button id="btn" onclick="calculate()">=</button>
+
+
+<h2 id="result"></h2>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
